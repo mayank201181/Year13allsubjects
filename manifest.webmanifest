@@ -1,0 +1,14 @@
+{
+  "name": "Vanishree's Year 13 IB DP2 Hub",
+  "short_name": "Year 13 DP2",
+  "description": "Vanishree's zero-login Year 13 IB Diploma DP2 study hub: all 8 IB subjects deep-linked with ?dp=2, exam-season mock/IA/practice panels, and DP2 Core milestones.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f8fc",
+  "theme_color": "#f6f8fc",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}

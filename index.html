@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vanishree’s Year 13 IB DP2 Hub — All Subjects &amp; Exam Season</title>
+<meta name="description" content="Vanishree's zero-login Year 13 IB Diploma DP2 study hub (Aug 2028–May 2029): all 8 IB subjects deep-linked with ?dp=2, DP2 exam-season mock/IA/practice panels, and a generic DP2 Core timeline (EE, TOK, CAS).">
+<meta name="theme-color" content="#f6f8fc" id="metaTheme">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Year 13 DP2">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+(function initTheme() {
+  try {
+    const saved = localStorage.getItem("y13hub.theme");
+    const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    if (saved === "dark" || saved === "light") {
+      document.documentElement.setAttribute("data-theme", saved);
+    }
+    const isDark = saved === "dark" || (saved !== "light" && prefersDark);
+    const meta = document.getElementById("metaTheme");
+    if (meta) meta.setAttribute("content", isDark ? "#0b1120" : "#f6f8fc");
+  } catch {}
+})();
+</script>
+<style>
+:root {
+  --bg: #f6f8fc;
+  --bg2: #edf1f8;
+  --card: #ffffff;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #dbe3f0;
+  --brand: #1d4ed8;
+  --brand-2: #1e3a8a;
+  --brand-ink: #ffffff;
+  --brand-soft: #dbeafe;
+  --gold: #b45309;
+  --gold-soft: #fef3c7;
+  --good: #15803d;
+  --good-soft: #dcfce7;
+  --shadow: 0 1px 2px rgba(15,23,42,.05), 0 8px 24px rgba(15,23,42,.06);
+  --shadow-hover: 0 2px 6px rgba(15,23,42,.08), 0 16px 34px rgba(15,23,42,.11);
+  --welcome-bg: linear-gradient(135deg, #eff6ff 0%, #ffffff 55%, #fefce8 100%);
+  --welcome-border: rgba(29, 78, 216, 0.22);
+  --badge-bg: rgba(15, 23, 42, 0.055);
+  --accent-mix: 100%;
+  --accent-bg-mix: 13%;
+  --spec-bg-mix: 10%;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0b1120; --bg2: #111a2e; --card: #131c31; --ink: #f1f5f9; --muted: #94a3b8;
+    --line: #293856; --brand: #60a5fa; --brand-2: #3b82f6; --brand-ink: #0b1120; --brand-soft: #172554;
+    --gold: #fbbf24; --gold-soft: #3a2708; --good: #4ade80; --good-soft: #12301f;
+    --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.28);
+    --shadow-hover: 0 2px 6px rgba(0,0,0,.42), 0 16px 36px rgba(0,0,0,.40);
+    --welcome-bg: linear-gradient(135deg, #13203d 0%, #131c31 55%, #2a2212 100%);
+    --welcome-border: rgba(96, 165, 250, 0.28);
+    --badge-bg: rgba(255, 255, 255, 0.08);
+    --accent-mix: 68%;
+    --accent-bg-mix: 20%;
+    --spec-bg-mix: 18%;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0b1120; --bg2: #111a2e; --card: #131c31; --ink: #f1f5f9; --muted: #94a3b8;
+  --line: #293856; --brand: #60a5fa; --brand-2: #3b82f6; --brand-ink: #0b1120; --brand-soft: #172554;
+  --gold: #fbbf24; --gold-soft: #3a2708; --good: #4ade80; --good-soft: #12301f;
+  --shadow: 0 1px 2px rgba(0,0,0,.35), 0 8px 24px rgba(0,0,0,.28);
+  --shadow-hover: 0 2px 6px rgba(0,0,0,.42), 0 16px 36px rgba(0,0,0,.40);
+  --welcome-bg: linear-gradient(135deg, #13203d 0%, #131c31 55%, #2a2212 100%);
+  --welcome-border: rgba(96, 165, 250, 0.28);
+  --badge-bg: rgba(255, 255, 255, 0.08);
+  --accent-mix: 68%;
+  --accent-bg-mix: 20%;
+  --spec-bg-mix: 18%;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: max(24px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(60px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+}
+header { margin: 4px 0 24px; }
+.top-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  flex-wrap: wrap; margin-bottom: 12px;
+}
+.eyebrow-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.eyebrow {
+  font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); margin: 0;
+}
+.pill-badge {
+  font-size: .72rem; font-weight: 800; padding: 3px 9px; border-radius: 999px; letter-spacing: .02em;
+}
+.pill-brand { background: var(--brand-soft); color: var(--brand); }
+.pill-gold { background: var(--gold-soft); color: var(--gold); }
+.pill-good { background: var(--good-soft); color: var(--good); }
+.actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.chip-btn {
+  appearance: none; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  border-radius: 999px; padding: 6px 12px; font: inherit; font-size: .79rem; font-weight: 700;
+  cursor: pointer; display: inline-flex; align-items: center; gap: 6px; text-decoration: none;
+  box-shadow: 0 1px 2px rgba(0,0,0,.04);
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.chip-btn:hover { transform: translateY(-1px); box-shadow: var(--shadow); border-color: var(--brand); }
+.chip-btn:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+.chip-btn[hidden] { display: none; }
+
+.hero-card {
+  background: var(--card); border: 1px solid var(--welcome-border); border-radius: 20px;
+  padding: 22px 22px 20px; box-shadow: var(--shadow);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px;
+}
+.hero-copy { flex: 1 1 320px; min-width: 0; }
+h1 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(1.95rem, 5.5vw, 2.95rem);
+  line-height: 1.06; letter-spacing: -.025em;
+  margin: 0 0 10px;
+}
+.lede {
+  color: var(--muted); font-size: .98rem; line-height: 1.56; margin: 0; max-width: 46rem;
+}
+.hero-ctas { display: flex; flex-direction: column; gap: 8px; flex: 0 1 250px; min-width: 210px; }
+.cta-primary, .cta-secondary {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 11px 16px; border-radius: 12px; font-weight: 800; font-size: .88rem;
+  text-decoration: none; transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease;
+}
+.cta-primary { background: var(--brand); color: var(--brand-ink); box-shadow: var(--shadow); }
+.cta-primary:hover { transform: translateY(-1px); background: var(--brand-2); }
+.cta-secondary { background: var(--bg2); color: var(--ink); border: 1px solid var(--line); }
+.cta-secondary:hover { transform: translateY(-1px); border-color: var(--brand); }
+.cta-primary:focus-visible, .cta-secondary:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; }
+
+.welcome-banner {
+  position: relative; margin-top: 14px; padding: 15px 18px; border-radius: 16px;
+  background: var(--welcome-bg); border: 1px solid var(--welcome-border); box-shadow: var(--shadow);
+  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  overflow: hidden;
+}
+.welcome-banner::before {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 3px;
+  background: linear-gradient(90deg, #1d4ed8, #0e7c86, #15803d, #c23b6e, #b45309, #7a4fb3);
+}
+.welcome-banner[hidden] { display: none; }
+.welcome-content { flex: 1 1 260px; min-width: 0; }
+.welcome-title { margin: 0 0 5px; font-size: 1rem; font-weight: 800; color: var(--ink); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.welcome-text { margin: 0; font-size: .88rem; line-height: 1.56; color: var(--muted); }
+.welcome-text strong { color: var(--ink); }
+.welcome-text code { font-family: inherit; font-weight: 700; font-size: .82rem; padding: 1px 5px; border-radius: 5px; background: var(--badge-bg); color: var(--ink); }
+.welcome-close {
+  appearance: none; border: 1px solid var(--line); background: var(--card); color: var(--muted);
+  border-radius: 10px; padding: 6px 11px; font: inherit; font-size: .76rem; font-weight: 700; cursor: pointer;
+}
+.welcome-close:hover { color: var(--ink); }
+
+.continue-row { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.continue {
+  display: none; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding: 10px 15px 10px 13px; border-radius: 12px; background: var(--card);
+  border: 1px solid var(--line); box-shadow: var(--shadow);
+  color: var(--ink); text-decoration: none; font-weight: 700; font-size: .92rem; max-width: 100%;
+  transition: transform .16s ease, box-shadow .16s ease;
+}
+.continue:hover { transform: translateY(-1px); box-shadow: var(--shadow-hover); }
+.continue.show { display: inline-flex; }
+.continue .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+.continue small { color: var(--muted); font-weight: 500; }
+
+h2 {
+  font-size: .8rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); margin: 34px 0 12px;
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+}
+h2 span.subcount { font-weight: 600; letter-spacing: .02em; text-transform: none; font-size: .82rem; }
+
+.grid {
+  display: grid; gap: 14px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+}
+.card {
+  position: relative; display: flex; flex-direction: column; gap: 11px;
+  background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+  padding: 17px 17px 15px 21px; color: inherit; box-shadow: var(--shadow); overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.card::before {
+  content: ""; position: absolute; inset: 0 auto 0 0; width: 5px; background: var(--accent);
+}
+.card:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); }
+.card-head { display: flex; gap: 12px; align-items: flex-start; }
+.glyph {
+  flex: none; width: 48px; height: 48px; border-radius: 13px;
+  display: grid; place-items: center; font-size: 1.38rem; font-weight: 700;
+  background: color-mix(in srgb, var(--accent) var(--accent-bg-mix), transparent);
+  color: color-mix(in srgb, var(--accent) var(--accent-mix), #ffffff);
+  font-family: "Fraunces", Georgia, serif;
+}
+.head-text { flex: 1; min-width: 0; }
+.title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+.card h3 { margin: 0 0 4px; font-size: 1.09rem; font-weight: 800; letter-spacing: -.01em; line-height: 1.22; }
+.card h3 a { color: inherit; text-decoration: none; }
+.card h3 a:hover { color: var(--brand); text-decoration: underline; }
+.card h3 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.badge-row { display: flex; flex-wrap: wrap; gap: 5px; }
+.spec-board {
+  display: inline-block; font-size: .72rem; font-weight: 700;
+  color: color-mix(in srgb, var(--accent) var(--accent-mix), #ffffff);
+  background: color-mix(in srgb, var(--accent) var(--spec-bg-mix), transparent);
+  padding: 2px 7px; border-radius: 6px;
+}
+.dp-count {
+  display: inline-block; font-size: .71rem; font-weight: 800;
+  color: var(--brand); background: var(--brand-soft);
+  padding: 2px 7px; border-radius: 6px;
+}
+.provisional-stamp {
+  display: inline-flex; align-items: center; gap: 5px;
+  font-size: .72rem; font-weight: 800; padding: 3px 8px; border-radius: 7px;
+  background: var(--gold-soft); color: var(--gold); border: 1px solid color-mix(in srgb, var(--gold) 28%, transparent);
+  width: fit-content;
+}
+.card-desc { margin: 0; color: var(--muted); font-size: .85rem; line-height: 1.48; }
+.card-desc strong { color: var(--ink); }
+
+/* DP2 Exam Season Panel inside each subject card */
+.exam-panel {
+  margin-top: auto; padding: 10px 11px; border-radius: 12px;
+  background: var(--bg); border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 7px;
+}
+.exam-panel-title {
+  display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap;
+  font-size: .71rem; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--muted);
+}
+.exam-papers-tag {
+  font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--ink);
+}
+.exam-links { display: flex; flex-wrap: wrap; gap: 6px; }
+.ex-link {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 5px 9px; border-radius: 8px; font-size: .76rem; font-weight: 700;
+  background: var(--card); border: 1px solid var(--line); color: var(--ink);
+  text-decoration: none; transition: border-color .14s ease, background-color .14s ease, transform .14s ease;
+}
+.ex-link:hover { border-color: var(--accent); transform: translateY(-1px); }
+.ex-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ex-link.primary {
+  background: color-mix(in srgb, var(--accent) 13%, var(--card));
+  border-color: color-mix(in srgb, var(--accent) 32%, var(--line));
+  color: color-mix(in srgb, var(--accent) var(--accent-mix), #ffffff);
+}
+.card-foot {
+  display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+  font-size: .73rem; color: var(--muted); padding-top: 2px;
+}
+.card-foot .host { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; opacity: .82; overflow-wrap: anywhere; }
+
+/* Quick-Jump Strip */
+.quick-jump {
+  padding: 15px 16px; border-radius: 16px; background: var(--card);
+  border: 1px solid var(--line); box-shadow: var(--shadow);
+}
+.quick-jump-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px;
+}
+.cram-label { font-size: .77rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.quick-tabs { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.quick-tab {
+  appearance: none; border: 1px solid var(--line); background: var(--bg); color: var(--muted);
+  border-radius: 999px; padding: 5px 11px; font: inherit; font-size: .76rem; font-weight: 700; cursor: pointer;
+}
+.quick-tab:hover { color: var(--ink); }
+.quick-tab[aria-pressed="true"] { background: var(--brand); color: var(--brand-ink); border-color: transparent; }
+.cram-strip { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.cram-pill {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 11px; border-radius: 999px;
+  background: var(--bg); border: 1px solid var(--line); color: var(--ink); text-decoration: none;
+  font-size: .8rem; font-weight: 700; transition: transform .15s ease, border-color .15s ease;
+}
+.cram-pill:hover { transform: translateY(-1px); border-color: var(--accent); }
+.cram-pill .cram-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; }
+
+/* Core Panel */
+.core-shell {
+  background: var(--card); border: 1px solid var(--line); border-radius: 20px;
+  padding: 20px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 16px;
+}
+.core-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.core-notice {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 999px;
+  background: var(--gold-soft); color: var(--gold); font-size: .76rem; font-weight: 800;
+}
+.core-pillars {
+  display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+}
+.pillar-card {
+  background: var(--bg); border: 1px solid var(--line); border-radius: 14px; padding: 14px 15px;
+}
+.pillar-card h3 { margin: 0 0 6px; font-size: .96rem; font-weight: 800; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.pillar-card p { margin: 0; font-size: .84rem; line-height: 1.5; color: var(--muted); }
+.pillar-card strong { color: var(--ink); }
+
+.timeline-scroll { overflow-x: auto; border-radius: 14px; border: 1px solid var(--line); }
+.timeline-table {
+  width: 100%; border-collapse: collapse; font-size: .84rem; min-width: 640px;
+  background: var(--card);
+}
+.timeline-table th, .timeline-table td {
+  text-align: left; vertical-align: top; padding: 11px 13px; border-bottom: 1px solid var(--line);
+  line-height: 1.48;
+}
+.timeline-table thead th {
+  background: var(--bg2); font-size: .74rem; font-weight: 800; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted);
+}
+.timeline-table tbody tr:last-child td { border-bottom: none; }
+.timeline-window { font-weight: 800; white-space: nowrap; color: var(--brand); }
+.timeline-window small { display: block; font-size: .7rem; font-weight: 600; color: var(--muted); }
+
+.save {
+  margin-top: 28px; padding: 16px 18px; border-radius: 16px; border: 1px dashed var(--line);
+  background: var(--bg2); font-size: .88rem; line-height: 1.56; color: var(--muted);
+}
+.save strong { color: var(--ink); }
+.save ul { margin: 8px 0 0; padding-left: 18px; }
+.save li + li { margin-top: 4px; }
+footer {
+  margin-top: 26px; font-size: .79rem; color: var(--muted); text-align: center; line-height: 1.5;
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="top-bar">
+      <div class="eyebrow-row">
+        <p class="eyebrow" id="greeting">Good morning, Vanishree</p>
+        <span class="pill-badge pill-brand">IB DP2 · Aug 2028–May 2029</span>
+        <span class="pill-badge pill-good">Zero Login · Auto-Saved</span>
+      </div>
+      <div class="actions">
+        <button type="button" class="chip-btn" id="welcomeShowBtn" aria-controls="welcomeBanner" aria-expanded="false" hidden>
+          ✨ DP2 Guide
+        </button>
+        <a class="chip-btn" href="https://year12allsubjects.vercel.app">
+          📘 Year 12–13 Hub
+        </a>
+        <button type="button" class="chip-btn" id="themeToggle" aria-label="Switch colour theme">
+          <span id="themeIcon" aria-hidden="true">🌗</span> <span id="themeLabel">Theme</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="hero-copy">
+        <div class="eyebrow-row" style="margin-bottom:8px;">
+          <span class="pill-badge pill-gold">May 2029 Exam Season Command Centre</span>
+          <span class="pill-badge pill-brand">8 IB Subjects · 33 DP2 Topics First</span>
+        </div>
+        <h1>Vanishree’s Year 13 IB DP2 Hub</h1>
+        <p class="lede">Your DP2 launchpad across all 8 IB Diploma apps — zero duplicated content. Every subject deep-links with <strong>?dp=2</strong> so Year 13 topics sit first while all 33 DP1 topics stay unlocked below for May 2029 revision, alongside direct Mock Paper, IA Criteria, Past-Paper Practice, and Core milestones.</p>
+      </div>
+      <div class="hero-ctas">
+        <a class="cta-primary" href="#core-panel">🧭 DP2 Core Timeline (EE · TOK · CAS)</a>
+        <a class="cta-secondary" href="https://year12allsubjects.vercel.app/core">🛠️ Open Interactive Core Toolkit →</a>
+      </div>
+    </div>
+
+    <section class="welcome-banner" id="welcomeBanner" aria-label="How DP2 mode works">
+      <div class="welcome-content">
+        <p class="welcome-title">
+          🎓 One Two-Year IB Diploma — Filtered for DP2
+          <span class="pill-badge pill-brand">?dp=2 Mode</span>
+        </p>
+        <p class="welcome-text">
+          Every subject link below opens your existing Year 12 app with <code>?dp=2</code> active: <strong>DP2 topics appear first</strong> and <strong>DP1 topics stay visibly dimmed &amp; unlocked below</strong> so you can revise the entire two-year syllabus for May 2029 exams. Tap <strong>Show all equally</strong> inside any app at any time to switch back to the full DP1+DP2 view.
+        </p>
+      </div>
+      <button type="button" class="welcome-close" id="welcomeHideBtn" aria-controls="welcomeBanner" aria-expanded="true">
+        Hide note
+      </button>
+    </section>
+
+    <div class="continue-row">
+      <a class="continue" id="continue" href="#"></a>
+    </div>
+  </header>
+
+  <main>
+  <h2>
+    <span>DP2 Subjects &amp; Exam Season Panels</span>
+    <span class="subcount" id="liveCount">8 subjects · 33 DP2 topics first · 33 DP1 unlocked</span>
+  </h2>
+  <div class="grid" id="subjects"></div>
+
+  <h2><span>⚡ 1-Tap DP2 Exam Season Shortcuts</span></h2>
+  <div class="quick-jump" aria-label="1-tap DP2 exam season shortcuts">
+    <div class="quick-jump-head">
+      <span class="cram-label" id="quickJumpHeading">📝 1-Tap Mock Exam Papers</span>
+      <div class="quick-tabs" role="group" aria-label="Choose DP2 shortcut destination">
+        <button type="button" class="quick-tab" data-mode="exam" aria-pressed="true">📝 Mock Papers</button>
+        <button type="button" class="quick-tab" data-mode="ia" aria-pressed="false">🧪 IA Criteria</button>
+        <button type="button" class="quick-tab" data-mode="dp2" aria-pressed="false">🎯 DP2 Topics</button>
+        <button type="button" class="quick-tab" data-mode="cram" aria-pressed="false">⚡ Exam Cram</button>
+        <button type="button" class="quick-tab" data-mode="practice" aria-pressed="false">📚 Practice Sets</button>
+      </div>
+    </div>
+    <div class="cram-strip" id="cramLinks" aria-label="Direct subject exam-season links"></div>
+  </div>
+
+  <h2 id="core-panel">
+    <span>🧭 IB Core — DP2 Timeline (Aug 2028–Apr 2029)</span>
+    <span class="subcount">EE · TOK · CAS checkpoints</span>
+  </h2>
+  <section class="core-shell" aria-label="IB Core DP2 timeline and checkpoints">
+    <div class="core-top">
+      <div>
+        <span class="core-notice">⚠️ Generic DP2 timeline — confirm exact dates with school coordinator</span>
+        <p class="card-desc" style="margin-top:8px;max-width:46rem;">
+          Use this generic month-by-month DP2 sequence to pace your Extended Essay, TOK Essay &amp; Exhibition sign-off, and CAS reflections ahead of May 2029 exams. Always follow your school coordinator’s official internal deadlines.
+        </p>
+      </div>
+      <a class="cta-secondary" href="https://year12allsubjects.vercel.app/core">
+        🧭 Open TOK · EE (/30) · CAS Toolkit →
+      </a>
+    </div>
+
+    <div class="core-pillars">
+      <div class="pillar-card">
+        <h3>📝 Extended Essay <span class="pill-badge pill-brand">4,000 words · /30</span></h3>
+        <p><strong>FA2027 30-mark guide:</strong> lock your research question &amp; evidence early DP2, submit a full ~4,000-word first draft for supervisor feedback, then complete your final 4,000-word upload and final reflection / viva.</p>
+      </div>
+      <div class="pillar-card">
+        <h3>🧠 Theory of Knowledge <span class="pill-badge pill-gold">1,600-word Essay + Exhibition</span></h3>
+        <p>Confirm your <strong>TOK Exhibition</strong> sign-off early DP2. Once the IBO releases the May 2029 Prescribed Titles (Sept 2028), plan, draft, and submit your <strong>1,600-word TOK Essay</strong> with <strong>TK/PPF</strong> reflections.</p>
+      </div>
+      <div class="pillar-card">
+        <h3>🌱 CAS Portfolio <span class="pill-badge pill-good">18 Months · 7 Outcomes</span></h3>
+        <p>Maintain balanced <strong>Creativity, Activity &amp; Service</strong> reflections across DP2, finish and document your collaborative <strong>CAS Project</strong>, audit all <strong>7 Learning Outcomes</strong>, and complete final coordinator sign-off.</p>
+      </div>
+    </div>
+
+    <div class="timeline-scroll" role="region" aria-label="Generic month-by-month DP2 Core timeline">
+      <table class="timeline-table">
+        <thead>
+          <tr>
+            <th>Window (confirm with coordinator)</th>
+            <th>Extended Essay (4,000 words · /30)</th>
+            <th>TOK (1,600-word Essay + Exhibition)</th>
+            <th>CAS (Reflections &amp; Project)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="timeline-window">Aug–Sep 2028<small>Confirm with coordinator</small></td>
+            <td>Finalise research, data/sources, and structured outline with supervisor.</td>
+            <td>Confirm DP1 TOK Exhibition sign-off; review May 2029 Prescribed Titles released by IBO (Sep).</td>
+            <td>Resume DP2 CAS experiences; confirm active CAS Project timeline &amp; supervisor.</td>
+          </tr>
+          <tr>
+            <td class="timeline-window">Oct 2028<small>Confirm with coordinator</small></td>
+            <td><strong>First full draft</strong> (~4,000 words) submitted to supervisor for written feedback.</td>
+            <td>Select Prescribed Title; complete initial planning outline &amp; first TK/PPF entry.</td>
+            <td>Mid-DP2 reflection checkpoint across Creativity, Activity &amp; Service strands.</td>
+          </tr>
+          <tr>
+            <td class="timeline-window">Nov–Dec 2028<small>Confirm with coordinator</small></td>
+            <td>Revise against FA2027 30-mark criteria; check citations, bibliography &amp; 4,000-word cap.</td>
+            <td><strong>TOK Essay first draft</strong> (≤1,600 words) reviewed with TOK teacher; second TK/PPF entry.</td>
+            <td>Complete CAS Project execution and log photographic/written evidence.</td>
+          </tr>
+          <tr>
+            <td class="timeline-window">Jan–Feb 2029<small>Confirm with coordinator</small></td>
+            <td><strong>Final EE submission</strong> (≤4,000 words) + final reflective statement / viva voce.</td>
+            <td><strong>Final TOK Essay submission</strong> (≤1,600 words) + final TK/PPF reflection signed off.</td>
+            <td>Audit all 7 CAS Learning Outcomes and close any remaining reflection gaps.</td>
+          </tr>
+          <tr>
+            <td class="timeline-window">Mar–Apr 2029<small>Confirm with coordinator</small></td>
+            <td>Core uploads locked by coordinator; pivot full focus to mock papers &amp; revision.</td>
+            <td>TOK complete; shift fully into May 2029 subject exam preparation.</td>
+            <td><strong>Final CAS interview &amp; portfolio sign-off</strong> before May 2029 exams begin.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="save">
+    <strong>📱 Pin Year 13 DP2 Hub on iPad or Laptop</strong>
+    <ul>
+      <li><strong>iPad / iPhone (Safari):</strong> tap <strong>Share → Add to Home Screen</strong> to install the <strong>Y13</strong> icon full-screen.</li>
+      <li><strong>Same Progress, Zero Duplication:</strong> All stars, spaced reviews, mastery scores, and exam attempts stay synced with your Year 12 subject apps.</li>
+      <li><strong>Provisional Notice:</strong> Maths AA and Spanish B retain their <em>Provisional — FA2029 subject brief</em> stamp pending the Feb 2027 full IBO guide re-alignment pass.</li>
+    </ul>
+  </div>
+  </main>
+
+  <footer id="footerStatus">Made for Vanishree · Year 13 IB Diploma DP2 Hub · May 2029 Exam Cohort</footer>
+</div>
+
+<script>
+const SUBJECTS = [
+  {
+    id: "physics",
+    shortLabel: "Physics",
+    name: "IB Physics (SL & HL)",
+    group: "Group 4 · FA2025 (No Paper 3)",
+    glyph: "Φ",
+    accent: "#1d4ed8",
+    url: "https://year12physics.vercel.app",
+    dp2Topics: 5,
+    dp1Topics: 5,
+    papers: "P1A · P1B · P2 SL/HL",
+    iaLabel: "Scientific Investigation IA",
+    dp2Focus: "Rotational & Relativity (A.4–A.5), Fields & Induction (D.1–D.4), Atomic, Quantum & Nuclear/Stars (E.1–E.5)."
+  },
+  {
+    id: "chemistry",
+    shortLabel: "Chemistry",
+    name: "IB Chemistry (SL & HL)",
+    group: "Group 4 · FA2025 (No Paper 3)",
+    glyph: "⚗",
+    accent: "#0e7c86",
+    url: "https://year12chemistry.vercel.app",
+    dp2Topics: 4,
+    dp1Topics: 4,
+    papers: "P1A · P1B · P2 SL/HL",
+    iaLabel: "Scientific Investigation IA",
+    dp2Focus: "Kinetics & Equilibrium (R2), Acids/Bases & Redox Electrochemistry (R3.1–3.2), Organic Analysis (S3.2) & Synthesis Mechanisms (R3.3–3.4)."
+  },
+  {
+    id: "biology",
+    shortLabel: "Biology",
+    name: "IB Biology (SL & HL)",
+    group: "Group 4 · FA2025 (No Paper 3)",
+    glyph: "🧬",
+    accent: "#15803d",
+    url: "https://year12biology.vercel.app",
+    dp2Topics: 4,
+    dp1Topics: 4,
+    papers: "P1A · P1B · P2 SL/HL",
+    iaLabel: "Scientific Investigation IA",
+    dp2Focus: "Organisms & Ecosystems Form/Function (B3–B4), Integration & Defence (C3–C4), DNA/Gene Expression (D1–D2) & Inheritance/Ecology (D3–D4)."
+  },
+  {
+    id: "psychology",
+    shortLabel: "Psychology",
+    name: "IB Psychology (SL & HL)",
+    group: "Group 3 · FA2027",
+    glyph: "Ψ",
+    accent: "#c23b6e",
+    url: "https://year12psychology.vercel.app",
+    dp2Topics: 4,
+    dp1Topics: 4,
+    papers: "P1 · P2 · P3 HL",
+    iaLabel: "Research Proposal IA",
+    dp2Focus: "Human Relationships (Context 3), Learning & Cognition (Context 4), HL Extensions (Culture/Motivation/Tech) & HL Paper 3 Data Analysis."
+  },
+  {
+    id: "economics",
+    shortLabel: "Economics",
+    name: "IB Economics (SL & HL)",
+    group: "Group 3 · FA2022",
+    glyph: "📈",
+    accent: "#7a4fb3",
+    url: "https://year12economics.vercel.app",
+    dp2Topics: 4,
+    dp1Topics: 4,
+    papers: "P1 · P2 · P3 HL",
+    iaLabel: "3 Commentaries IA",
+    dp2Focus: "Demand- & Supply-Side Macro Policies (3B), Trade & Integration (4A), Exchange Rates, BoP & Development (4B) & HL Paper 3 Quantitative Policy."
+  },
+  {
+    id: "englishlit",
+    shortLabel: "English A: Lit",
+    name: "IB English A: Literature (SL & HL)",
+    group: "Group 1 · FA2021",
+    glyph: "Aa",
+    accent: "#b0413e",
+    url: "https://year12englishlit.vercel.app",
+    dp2Topics: 4,
+    dp1Topics: 4,
+    papers: "P1 SL/HL · P2",
+    iaLabel: "Individual Oral & HL Essay",
+    dp2Focus: "Intertextuality (AoE 3), 7 Central Concepts & Global Issues (IO), Paper 1 & Paper 2 Comparative Exam Craft & HL Essay (1,200–1,500w)."
+  },
+  {
+    id: "mathsaa",
+    shortLabel: "Maths AA",
+    name: "IB Mathematics: AA (SL & HL)",
+    group: "Group 5 · FA2029 Brief",
+    glyph: "∑",
+    accent: "#2563eb",
+    url: "https://year12mathsaa.vercel.app",
+    dp2Topics: 4,
+    dp1Topics: 4,
+    papers: "P1 · P2 · P3 HL",
+    iaLabel: "Inquiry Exploration IA",
+    provisional: "Provisional — FA2029 subject brief",
+    dp2Focus: "Complex Numbers, Proofs & Linear Systems (1B HL), 3D Vectors & Planes (3B HL), Statistics & Distributions (4), Integration, DEs & Maclaurin (5B)."
+  },
+  {
+    id: "spanishb",
+    shortLabel: "Spanish B",
+    name: "IB Spanish B (SL & HL)",
+    group: "Group 2 · FA2029 Brief (No Paper 3)",
+    glyph: "ñ",
+    accent: "#d97706",
+    url: "https://year12spanishb.vercel.app",
+    dp2Topics: 4,
+    dp1Topics: 4,
+    papers: "P1 · P2 Read & Listen",
+    iaLabel: "Individual Oral IA",
+    extraLink: { label: "🗣️ 1,000+ Vocab", path: "/vocab" },
+    provisional: "Provisional — FA2029 subject brief",
+    dp2Focus: "Organización social (Theme 4), Compartir el planeta (Theme 5), Paper 1/2 Exam Mastery & HL Literature Extract Analysis."
+  }
+];
+
+const KEY = "y13hub.lastOpened";
+const WELCOME_KEY = "y13hub.welcomeHidden";
+const THEME_KEY = "y13hub.theme";
+
+function dpUrl(base, subpath = "/", withDp2 = true) {
+  const clean = base.replace(/\/$/, "");
+  const p = subpath.startsWith("/") ? subpath : "/" + subpath;
+  return clean + p + (withDp2 ? "?dp=2" : "");
+}
+
+function readStore() { try { return JSON.parse(localStorage.getItem(KEY) || "{}"); } catch { return {}; } }
+function writeStore(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} }
+function ago(ts) {
+  const m = Math.round((Date.now() - ts) / 60000);
+  if (m < 1) return "just now";
+  if (m < 60) return m + " min ago";
+  const h = Math.round(m / 60);
+  if (h < 24) return h + (h === 1 ? " hour ago" : " hours ago");
+  const d = Math.round(h / 24);
+  if (d === 1) return "yesterday";
+  if (d < 30) return d + " days ago";
+  return new Date(ts).toLocaleDateString();
+}
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+const store = readStore();
+
+const QUICK_MODES = {
+  exam: { heading: "📝 1-Tap Mock Exam Papers", suffix: "Mocks", urlFor: s => dpUrl(s.url, "/exam", false) },
+  ia: { heading: "🧪 1-Tap IA Criteria & Rubrics", suffix: "IA", urlFor: s => dpUrl(s.url, "/ia", false) },
+  dp2: { heading: "🎯 1-Tap DP2 Subject Dashboards (?dp=2)", suffix: "DP2", urlFor: s => dpUrl(s.url, "/", true) },
+  cram: { heading: "⚡ 1-Tap DP2 Exam Cram Sheets", suffix: "Cram", urlFor: s => dpUrl(s.url, "/cram", true) },
+  practice: { heading: "📚 1-Tap Past-Paper Practice Sets (?dp=2)", suffix: "Sets", urlFor: s => dpUrl(s.url, "/topics", true) },
+};
+let quickMode = "exam";
+
+function renderQuickJump() {
+  const el = document.getElementById("cramLinks");
+  const headingEl = document.getElementById("quickJumpHeading");
+  const cfg = QUICK_MODES[quickMode] || QUICK_MODES.exam;
+  if (headingEl) headingEl.textContent = cfg.heading;
+  el.innerHTML = SUBJECTS.map(s => {
+    const href = cfg.urlFor(s);
+    return `<a class="cram-pill" style="--accent:${s.accent}" href="${esc(href)}" data-id="${s.id}"><span class="cram-dot"></span>${esc(s.shortLabel)} ${cfg.suffix}</a>`;
+  }).join("");
+  document.querySelectorAll(".quick-tab").forEach(btn => {
+    btn.setAttribute("aria-pressed", String(btn.dataset.mode === quickMode));
+  });
+}
+
+function render() {
+  const grid = document.getElementById("subjects");
+  const dp2Total = SUBJECTS.reduce((sum, s) => sum + s.dp2Topics, 0);
+  const dp1Total = SUBJECTS.reduce((sum, s) => sum + s.dp1Topics, 0);
+  document.getElementById("liveCount").textContent = `${SUBJECTS.length} subjects · ${dp2Total} DP2 topics first · ${dp1Total} DP1 unlocked`;
+
+  grid.innerHTML = SUBJECTS.map(s => {
+    const mainHref = dpUrl(s.url, "/", true);
+    const examHref = dpUrl(s.url, "/exam", false);
+    const iaHref = dpUrl(s.url, "/ia", false);
+    const topicsHref = dpUrl(s.url, "/topics", true);
+    const cramHref = dpUrl(s.url, "/cram", true);
+    const opened = store[s.id];
+    const host = s.url.replace(/^https?:\/\//, "").replace(/\/$/, "") + "/?dp=2";
+    const provHtml = s.provisional
+      ? `<span class="provisional-stamp">⚠️ ${esc(s.provisional)}</span>`
+      : "";
+    const extraHtml = s.extraLink
+      ? `<a class="ex-link" href="${esc(dpUrl(s.url, s.extraLink.path, false))}" data-id="${s.id}">${esc(s.extraLink.label)}</a>`
+      : "";
+
+    return `<article class="card" style="--accent:${s.accent}" data-subject="${s.id}">
+      <div class="card-head">
+        <div class="glyph" aria-hidden="true">${esc(s.glyph)}</div>
+        <div class="head-text">
+          <div class="title-row">
+            <h3><a href="${esc(mainHref)}" data-id="${s.id}">${esc(s.name)}</a></h3>
+            <span class="pill-badge pill-brand" style="flex:none;">DP2</span>
+          </div>
+          <div class="badge-row">
+            <span class="spec-board">${esc(s.group)}</span>
+            <span class="dp-count">${s.dp2Topics} DP2 · ${s.dp1Topics} DP1</span>
+          </div>
+        </div>
+      </div>
+      ${provHtml}
+      <p class="card-desc"><strong>DP2 focus:</strong> ${esc(s.dp2Focus)}</p>
+      <div class="exam-panel" aria-label="${esc(s.shortLabel)} DP2 exam season panel">
+        <div class="exam-panel-title">
+          <span>🎯 DP2 Exam Season</span>
+          <span class="exam-papers-tag">${esc(s.papers)}</span>
+        </div>
+        <div class="exam-links">
+          <a class="ex-link primary" href="${esc(mainHref)}" data-id="${s.id}">📘 DP2 Guide</a>
+          <a class="ex-link" href="${esc(examHref)}" data-id="${s.id}">📝 Mock Papers</a>
+          <a class="ex-link" href="${esc(iaHref)}" data-id="${s.id}">🧪 ${esc(s.iaLabel)}</a>
+          <a class="ex-link" href="${esc(topicsHref)}" data-id="${s.id}">📚 Practice Sets</a>
+          <a class="ex-link" href="${esc(cramHref)}" data-id="${s.id}">⚡ Cram</a>
+          ${extraHtml}
+        </div>
+      </div>
+      <div class="card-foot">
+        <span>${opened ? "Last opened " + ago(opened) : "DP2 first · Zero login"}</span>
+        <span class="host">${esc(host)}</span>
+      </div>
+    </article>`;
+  }).join("");
+
+  renderQuickJump();
+
+  const last = Object.entries(store)
+    .filter(([id]) => SUBJECTS.some(s => s.id === id))
+    .sort((a, b) => b[1] - a[1])[0];
+  const cont = document.getElementById("continue");
+  if (last) {
+    const s = SUBJECTS.find(x => x.id === last[0]);
+    cont.href = dpUrl(s.url, "/", true);
+    cont.dataset.id = s.id;
+    cont.innerHTML = `<span class="dot" style="background:${s.accent}"></span>Continue DP2: ${esc(s.name)} <small>· ${ago(last[1])} →</small>`;
+    cont.classList.add("show");
+  } else {
+    cont.classList.remove("show");
+  }
+}
+
+document.addEventListener("click", e => {
+  const tab = e.target.closest(".quick-tab");
+  if (tab && tab.dataset.mode && QUICK_MODES[tab.dataset.mode]) {
+    quickMode = tab.dataset.mode;
+    renderQuickJump();
+    return;
+  }
+  const a = e.target.closest("a[data-id]");
+  if (!a) return;
+  store[a.dataset.id] = Date.now();
+  writeStore(store);
+});
+
+function updateGreeting() {
+  const h = new Date().getHours();
+  const part = h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+  document.getElementById("greeting").textContent = part + ", Vanishree";
+}
+updateGreeting();
+
+(function setupWelcomeBanner() {
+  const banner = document.getElementById("welcomeBanner");
+  const hideBtn = document.getElementById("welcomeHideBtn");
+  const showBtn = document.getElementById("welcomeShowBtn");
+  function sync(hidden) {
+    banner.hidden = hidden;
+    showBtn.hidden = !hidden;
+    hideBtn.setAttribute("aria-expanded", String(!hidden));
+    showBtn.setAttribute("aria-expanded", String(!hidden));
+  }
+  let hidden = false;
+  try { hidden = localStorage.getItem(WELCOME_KEY) === "1"; } catch {}
+  sync(hidden);
+  hideBtn.addEventListener("click", () => { try { localStorage.setItem(WELCOME_KEY, "1"); } catch {} sync(true); });
+  showBtn.addEventListener("click", () => { try { localStorage.removeItem(WELCOME_KEY); } catch {} sync(false); });
+})();
+
+(function setupThemeToggle() {
+  const btn = document.getElementById("themeToggle");
+  const icon = document.getElementById("themeIcon");
+  const label = document.getElementById("themeLabel");
+  const metaTheme = document.getElementById("metaTheme");
+  function effectiveDark() {
+    const attr = document.documentElement.getAttribute("data-theme");
+    if (attr === "dark") return true;
+    if (attr === "light") return false;
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  }
+  function updateUI() {
+    const dark = effectiveDark();
+    icon.textContent = dark ? "☀️" : "🌙";
+    label.textContent = dark ? "Light" : "Dark";
+    btn.setAttribute("aria-pressed", String(dark));
+    btn.setAttribute("aria-label", dark ? "Switch to light colour theme" : "Switch to dark colour theme");
+    if (metaTheme) metaTheme.setAttribute("content", dark ? "#0b1120" : "#f6f8fc");
+  }
+  btn.addEventListener("click", () => {
+    const next = effectiveDark() ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem(THEME_KEY, next); } catch {}
+    updateUI();
+  });
+  if (window.matchMedia) {
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", updateUI);
+  }
+  updateUI();
+})();
+
+render();
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) {
+    updateGreeting();
+    render();
+  }
+});
+</script>
+</body>
+</html>
